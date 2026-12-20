@@ -1,42 +1,100 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="Le projet CartoDrone : contexte, auteur, partenaires, sources et crédits.">
-  <title>À propos — CartoDrone</title>
-  <link rel="stylesheet" href="../css/style.css">
-  <script src="../js/script.js" defer></script>
-</head>
-<body>
-  <header>
-    <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
-      <ul>
-        <li><a href="../index.html">Accueil</a></li>
-        <li><a href="cartographie.html">Cartographie</a></li>
-        <li><a href="fosse.html">Fosse pédologique</a></li>
-        <li><a href="analyses.html">Analyses du sol</a></li>
-        <li><a href="recommandation.html">Recommandation</a></li>
-        <li><a href="a-propos.html" aria-current="page">À propos</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
+    <meta
+      name="description"
+      content="Le projet CartoDrone : contexte, auteur, partenaires, sources et crédits."
+    />
+    <title>À propos — CartoDrone</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <script src="../js/script.js" defer></script>
+  </head>
+  <body>
+    <!-- ===== EN-TÊTE ===== -->
+    <header class="entete">
+      <a class="logo" href="../index.html">
+        <img
+          src="../images/logo.png"
+          alt="CartoDrone, retour à l'accueil"
+          width="173"
+          height="180"
+        />
+      </a>
+      <button
+        class="bouton-menu"
+        type="button"
+        aria-expanded="false"
+        aria-controls="menu"
+      >
+        ☰ Menu
+      </button>
+      <nav class="menu-principal" id="menu"  aria-label="Menu principal">
+        <ul>
+          <li><a href="../index.html">Accueil</a></li>
+          <li><a href="cartographie.html">Cartographie</a></li>
+          <li><a href="fosse.html">Fosse pédologique</a></li>
+          <li><a href="analyses.html">Analyses du sol</a></li>
+          <li><a href="recommandation.html">Recommandation</a></li>
+          <li><a href="a-propos.html" aria-current="page">À propos</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
 
-  <main>
-    <h1>À propos</h1>
+    <main>
+      <div class="contenu">
+        <h1>À propos</h1>
+        <section class="carte">
+          <h2>Qui suis-je ?</h2>
+          <p>
+            Je m'appelle Kambou Roméo Xavier. Je suis étudiant à l'AgriTech a la
+            Digital Farming School (UM6P | INP-HB). J'ai un parcours de juriste
+            , communication digitale et de commercial.
+          </p>
+          <h2>Pourquoi ce projet ?</h2>
+          <p>
+            CartoDrone est réalisé pour le Brief projet 3 (décembre 2026). C'est un
+            support pour les futurs élèves du cours de pédologie et pour les
+            agriculteurs. Un agriculteur doit souvent décider quoi planter sans
+            connaître vraiment son sol. Ce site montre comment un drone, une
+            fosse pédologique et des analyses de laboratoire donnent des
+            informations concrètes pour décider. Les futurs élèves y trouvent
+            les étapes à suivre, et les agriculteurs un outil qui leur indique
+            si une culture peut réussir sur leur sol.
+          </p>
+          <h2>Sources</h2>
+          <ul>
+            <li>
+              <a
+                href="https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=2175"
+                >FAO Ecocrop : maïs</a
+              >
+            </li>
+            <li>
+              <a href="https://ggim.un.org/ggim_20171012/country%20reports/RAPPORT%20PAYS%20DE%20LA%20C%C3%94TE%20D'IVOIRE%20-%20BNETD%20CCT%202015.pdf">BNETD (Centre de Cartographie et de Télédétection)</a>
+            
+            </li>
+            <li><a href="https://annuaireci.com/service-public/centre-national-de-recherche-agronomique/">CNRA, Centre National de Recherche Agronomique.</a>
+            </li>
+          </ul>
+          <h2>Crédits des images</h2>
 
-    <!-- TODO :
-      Présentez-vous, le contexte du projet (formation, cours de pédologie),
-      les partenaires du terrain, les sources de vos données et les crédits
-      des images et des vidéos.
-    -->
-  </main>
+          <p>
+            Les photographies de ce site ont été réalisées par Kambou Roméo Xavier. Les autres images proviennent de la plateforme Pinterest. 
+          </p>
+          <h2>Partenaires de terrain</h2>
+          <p>Membre du groupe A2 et B2.</p>
+          <img src="../images/partenaire.jpeg" alt="partenaires"  >
+        </section>
+      </div>
+    </main>
 
-  <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
-  </footer>
-</body>
+    <!-- ===== PIED DE PAGE ===== -->
+    <footer>
+      <p>CartoDrone · Brief 3 · Décembre 2026 · KAMBOU Roméo Xavier</p>
+    </footer>
+  </body>
 </html>
