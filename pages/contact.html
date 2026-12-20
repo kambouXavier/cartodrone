@@ -10,9 +10,25 @@
   <script src="../js/script.js" defer></script>
 </head>
 <body>
-  <header>
-    <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
+  <!--en tete-->
+    <header class="entete">
+      <a class="logo" href="../index.html">
+        <img
+          src="../images/logo.png"
+          alt="CartoDrone, retour à l'accueil"
+          width="173"
+          height="180"
+        >
+      </a>
+      <button
+        class="bouton-menu"
+        type="button"
+        aria-expanded="false"
+        aria-controls="menu"
+      >
+        ☰ Menu
+      </button>
+    <nav class="menu-principal" id="menu" aria-label="Menu principal">
       <ul>
         <li><a href="../index.html">Accueil</a></li>
         <li><a href="cartographie.html">Cartographie</a></li>
@@ -26,14 +42,58 @@
   </header>
 
   <main>
-    <h1>Contact</h1>
+    <div class="contenu">
+      <h1>Contact</h1>
+      <p>Une question sur le cours, les données de la parcelle ou l’utilisation de CartoDrone ? Préparez votre demande.</p>
 
-    <!-- TODO :
-      Formulaire de contact amélioré : en plus du nom, de l'e-mail et du message,
-      ajoutez des champs utiles aux visiteurs (profil, objet de la demande,
-      culture concernée…). Chaque champ a son <label>. La validation et les
-      messages sont gérés en JavaScript (section FORMULAIRE DE CONTACT de js/script.js).
-    -->
+      <form class="carte" >
+        <h2>Votre demande</h2>
+        <div class="grille champs">
+          <div class="champ">
+            <label for="nom">Nom complet</label>
+            <input type="text"  name="nom" autocomplete="name" placeholder="Ex : Kambou Roméo Xavier" required>
+            <p class="erreur" id="erreur-nom"></p>
+          </div>
+          <div class="champ">
+            <label for="email">Adresse e-mail</label>
+            <input type="email" name="email" autocomplete="email"  placeholder="Ex : carterromipro@gmail.com" required>
+          </div>
+          <div class="champ">
+            <label for="profil">Profil</label>
+            <select name="profil" required>
+              <option value="">Choisir…</option>
+              <option value="eleve">Élève</option>
+              <option value="agriculteur">Agriculteur</option>
+              <option value="formateur">Formateur</option>
+              <option value="autre">Autre</option>
+            </select>
+          </div>
+          <div class="champ">
+            <label for="telephone">Téléphone (facultatif)</label>
+            <input type="number"  name="telephone" autocomplete="number" placeholder="Ex : 0142623351" required>
+          </div>
+          <div class="champ">
+            <label for="demande">Type de demande</label>
+            <select  name="demande"  required>
+              <option value="">Choisir…</option>
+              <option value="cours">Question sur le cours</option>
+              <option value="donnees">Données de la parcelle</option>
+              <option value="outil">Utilisation de CartoDrone</option>
+              <option value="conseil">Demande de conseil</option>
+            </select>
+          </div>
+          <div class="champ">
+            <label for="culture">Culture concernée (facultatif)</label>
+              <input type="text" name="culture" autocomplete="name" placeholder="Ex : Maïs" required>
+          </div>
+          <div class="champ champ-large">
+            <label for="message">Votre message</label>
+            <textarea name="message" placeholder="Ex : j'aimerais savoir c'est quoi le drone" required></textarea>
+          </div>
+        </div>
+        <button class="bouton" type="submit">Soumettre</button>
+      </form>
+    </div>
   </main>
 
   <footer>
