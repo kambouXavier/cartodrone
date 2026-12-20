@@ -18,10 +18,31 @@
 // les constantes analyseSol et besoinsCultures y sont donc utilisables.
 // =========================================================
 
+// Indique au CSS que JavaScript fonctionne
+document.documentElement.classList.add("js");
+
 // ===== MENU =====
 
+const boutonMenu = document.querySelector(".bouton-menu");
+const menu = document.querySelector(".menu-principal");
+
+if (boutonMenu && menu) {
+  boutonMenu.addEventListener("click", () => {
+    const estOuvert = menu.classList.toggle("ouvert");
+    boutonMenu.setAttribute("aria-expanded", estOuvert);
+  });
+
+  // La touche Échap ferme le menu
+  document.addEventListener("keydown", (evenement) => {
+    if (evenement.key === "Escape" && menu.classList.contains("ouvert")) {
+      menu.classList.remove("ouvert");
+      boutonMenu.setAttribute("aria-expanded", "false");
+      boutonMenu.focus();
+    }
+  });
+}
 
 // ===== OUTIL DE RECOMMANDATION (pages/recommandation.html) =====
 
-
 // ===== FORMULAIRE DE CONTACT (pages/contact.html) =====
+
