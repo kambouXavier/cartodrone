@@ -1,43 +1,175 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="Réaliser une fosse pédologique et lire les horizons du sol : méthode, observations et photos de terrain.">
-  <title>Fosse pédologique — CartoDrone</title>
-  <link rel="stylesheet" href="../css/style.css">
-  <script src="../js/script.js" defer></script>
-</head>
-<body>
-  <header>
-    <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
-      <ul>
-        <li><a href="../index.html">Accueil</a></li>
-        <li><a href="cartographie.html">Cartographie</a></li>
-        <li><a href="fosse.html" aria-current="page">Fosse pédologique</a></li>
-        <li><a href="analyses.html">Analyses du sol</a></li>
-        <li><a href="recommandation.html">Recommandation</a></li>
-        <li><a href="a-propos.html">À propos</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
+  <head>
+    <meta charset="UTF-8" >
+    <meta name="viewport" content="width=device-width, initial-scale=1" >
+    <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
+    <meta
+      name="description"
+      content="Réaliser une fosse pédologique et lire les horizons du sol : méthode, observations et photos de terrain."
+    >
+    <title>Fosse pédologique — CartoDrone</title>
+    <link rel="stylesheet" href="../css/style.css" >
+    <script src="../js/script.js" defer></script>
+  </head>
+  <body>
+    <!-- en tete -->
+    <header class="entete">
+      <a class="logo" href="../index.html">
+        <img
+          src="../images/Logo.png"
+          alt="CartoDrone, retour à l'accueil"
+          width="173"
+          height="180"
+        >
+      </a>
+      <button
+        class="bouton-menu"
+        type="button"
+        aria-expanded="false"
+        aria-controls="menu"
+      >
+        ☰ Menu
+      </button>
+      <nav class="menu-principal" id="menu" aria-label="Menu principal">
+        <ul>
+          <li><a href="../index.html">Accueil</a></li>
+          <li><a href="cartographie.html">Cartographie</a></li>
+          <li>
+            <a href="fosse.html" aria-current="page">Fosse pédologique</a>
+          </li>
+          <li><a href="analyses.html">Analyses du sol</a></li>
+          <li><a href="recommandation.html">Recommandation</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
 
-  <main>
-    <h1>La fosse pédologique</h1>
+    <main>
+      <div class="contenu">
+        <h1>Fosse pédologique</h1>
+        <p>
+          Ouvrez un profil de sol et apprenez à reconnaître ses différents
+          horizons.
+        </p>
+        <img
+          class="photo"
+          src="../images/fossPedoImg1.jpeg"
+          alt="Une personne creuse une fosse pédologie"
+        >
 
-    <!-- TODO :
-      Expliquez comment réaliser une fosse pédologique et décrivez les horizons
-      observés (profondeur, couleur, texture, structure, racines), avec vos photos,
-      votre capsule vidéo et au moins un lien vers une ressource web fiable.
-      Le détail complet va dans docs/rapport-fosse.md.
-    -->
-  </main>
+        <h2>Ouvrir une fosse pédologique</h2>
+        <p>
+          La fosse est une coupe verticale du sol, de la surface jusqu'à la
+          roche. Ses couches, appelées horizons, racontent son histoire : la
+          matière organique, l'eau, les racines, l'argile qui s'est déplacée
+          avec le temps.
+        </p>
 
-  <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
-  </footer>
-</body>
+        <h2>Les étapes clés</h2>
+        <div class="grille trois-colonnes">
+          <article class="carte">
+            <h3><span class="numero">01</span>Choisir l'emplacement</h3>
+            <p>
+              Un endroit représentatif de la parcelle, à l'écart des arbres
+              isolés, des chemins et des zones de rejet.
+            </p>
+          </article>
+          <article class="carte">
+            <h3><span class="numero">02</span>Creuser</h3>
+            <p>
+              Creuser environ 1,2 m de profondeur et 1 m de large, avec une face
+              bien dressée à la pelle ou à la pioche.
+            </p>
+          </article>
+          <article class="carte">
+            <h3><span class="numero">03</span>Décrire chaque horizon</h3>
+            <p>
+              Épaisseur, couleur, texture au toucher, racines, cailloux,
+              humidité.
+            </p>
+          </article>
+          <article class="carte">
+            <h3><span class="numero">04</span>Prélever</h3>
+            <p>
+              Prélever un échantillon de chaque horizon, dans un sac étiqueté,
+              pour l'analyse de laboratoire.
+            </p>
+          </article>
+          <p class="carte">
+            <strong>Sécurité :</strong> repérez les réseaux enterrés avant de
+            creuser, et ne descendez jamais dans une fosse non étayée au-delà de
+            1,2 m. Creusez en escalier.
+          </p>
+        </div>
+
+        <div class="grille deux-colonnes">
+          <section class="carte">
+            <h2>Profil de la fosse</h2>
+            <ol class="profil">
+              <li class="horizon-o">
+                <span class="lettre">AP</span>
+                <span class="detail"
+                  ><strong>Horizon labouré / de surface</strong
+                  ><small
+                    >Mélange de matière organique et minérale.</small
+                  ></span
+                >
+                <small>5/1 (10YR)</small>
+              </li>
+              <li class="horizon-a">
+                <span class="lettre">A1 ou A2</span>
+                <span class="detail"
+                  ><strong>Horizon de transition</strong
+                  ><small>Appauvri en matière organique.</small></span
+                >
+                <small>4/1 (10YR)</small>
+              </li>
+              <li class="horizon-b">
+                <span class="lettre">AB</span>
+                <span class="detail"
+                  ><strong>Horizon intermédiaire</strong
+                  ><small
+                    >Transition vers l'horizon d'accumulation.</small
+                  ></span
+                >
+                <small>7/5 (7.5YR)</small>
+              </li>
+              <li class="horizon-c">
+                <span class="lettre">B</span>
+                <span class="detail"
+                  ><strong>Horizon d'accumulation</strong
+                  ><small>Enrichi en oxydes de fer.</small></span
+                >
+                <small>4/6 (5YR)</small>
+              </li>
+            </ol>
+            <p class="note">
+              Profil schématique : la présence des horizons et la couleur des horizons
+              varient selon le sol et la profondeur de la fosse.
+            </p>
+          </section>
+          <div>
+            <video controls>
+              <source
+                src="../videos/profilFossePedologie.mp4"
+                type="video/mp4"
+              >
+            </video>
+          </div>
+        </div>
+
+        <a class="lien-fort" href="https://fao.org/4/a0541e/a0541e.pdf"
+          >Pour aller plus loin : guide FAO de description des sols (en anglais)
+          ➜</a
+        >
+      </div>
+    </main>
+
+    <!-- pied de page-->
+    <footer>
+      <p>CartoDrone · Brief 3 · Décembre 2026 · KAMBOU Roméo Xavier</p>
+    </footer>
+  </body>
 </html>
