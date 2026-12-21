@@ -17,16 +17,17 @@
 // = 10 000 m² × profondeur (m) × densité apparente (t/m³).
 // Détaillez votre calcul dans docs/rapport-fosse.md.
 const analyseSol = {
-  parcelle: null,          // texte : nom ou lieu de la parcelle
-  surfaceHa: null,         // nombre : surface mesurée par drone / GPS, en hectares (ha)
-  profondeurCm: null,      // nombre : épaisseur de sol analysée, en centimètres (cm)
-  densiteApparente: null,  // nombre : densité apparente du sol, en t/m³
-  ph: null,                // nombre : pH eau
-  azote: null,             // nombre : azote disponible, en kg N/ha
-  phosphore: null,         // nombre : phosphore assimilable, en kg P2O5/ha
-  potassium: null,         // nombre : potassium échangeable, en kg K2O/ha
-  matiereOrganique: null,  // nombre : matière organique, en % (environ carbone organique × 1,72)
-  texture: null            // texte : une des textures de la liste ci-dessous
+  donneesFictives: true,
+  parcelle: "Parcelle école",
+  surfaceHa: 1,               // surface mesurée par drone / GPS (ha)
+  profondeurCm: 30,           // épaisseur de sol analysée (cm)
+  densiteApparente: 1.3,      // t/m³
+  ph: 6.5,                    // pH eau
+  azote: 40,                  // kg N/ha
+  phosphore: 20,              // kg P2O5/ha
+  potassium: 135,             // kg K2O/ha
+  matiereOrganique: 2.24,     // % (carbone organique 1,3 % × 1,72)
+  texture: "sablo-limoneuse"  // sableuse, sablo-limoneuse, limoneuse, limono-argileuse, argileuse
 };
 
 // Textures possibles : écrivez-les TOUJOURS avec ces mots exacts, dans
@@ -54,6 +55,66 @@ const besoinsCultures = [
     source: "À compléter (fiche technique, cours AG4…)" // texte : d'où viennent ces valeurs
   }
 
+   {
+    id: "riz",
+    nom: "Riz",
+    nomScientifique: "Oryza sativa",
+    rendementVise: null,
+    phMin: 5.5,
+    phMax: 7,
+    azote: 50,
+    phosphore: 30,
+    potassium: 30,
+    matiereOrganiqueMin: 2,
+    textures: ["limoneuse", "limono-argileuse", "argileuse"],
+    aVerifier: true,
+    source: "N-P-K : FAO, variétés traditionnelles ; pH et texture à vérifier"
+  },
+  {
+    id: "manioc",
+    nom: "Manioc",
+    nomScientifique: "Manihot esculenta",
+    rendementVise: null,
+    phMin: 5.5,
+    phMax: 8,
+    azote: 68,
+    phosphore: 45,
+    potassium: 68,
+    matiereOrganiqueMin: 2,
+    textures: ["sableuse", "sablo-limoneuse", "limoneuse"],
+    aVerifier: true,
+    source: "pH et texture : FAO Ecocrop ; N-P-K : FAO, engrais au Ghana"
+  },
+  {
+    id: "arachide",
+    nom: "Arachide",
+    nomScientifique: "Arachis hypogaea",
+    rendementVise: null,
+    phMin: 5.5,
+    phMax: 6.5,
+    azote: 25,
+    phosphore: 50,
+    potassium: 30,
+    matiereOrganiqueMin: 2,
+    textures: ["sablo-limoneuse", "limoneuse"],
+    aVerifier: true,
+    source: "pH et texture : FAO Ecocrop ; N-P-K : FAO, gestion des nutriments"
+  },
+  {
+    id: "soja",
+    nom: "Soja",
+    nomScientifique: "Glycine max",
+    rendementVise: null,
+    phMin: 5.5,
+    phMax: 6.5,
+    azote: 30,
+    phosphore: 60,
+    potassium: 80,
+    matiereOrganiqueMin: 2,
+    textures: ["sablo-limoneuse", "limoneuse", "limono-argileuse"],
+    aVerifier: true,
+    source: "pH et texture : FAO Ecocrop ; N-P-K : FAO, sols pauvres en P et K"
+  }
   // TODO : ajoutez vos cultures ici, avec exactement les mêmes champs et les mêmes unités.
   // N'oubliez pas la virgule entre deux objets du tableau.
 ];
