@@ -1,43 +1,134 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="Cartographier une parcelle agricole avec un drone et un GPS : planification de la mission, collecte et traitement des données.">
-  <title>Cartographie — CartoDrone</title>
-  <link rel="stylesheet" href="../css/style.css">
-  <script src="../js/script.js" defer></script>
-</head>
-<body>
-  <header>
-    <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
-      <ul>
-        <li><a href="../index.html">Accueil</a></li>
-        <li><a href="cartographie.html" aria-current="page">Cartographie</a></li>
-        <li><a href="fosse.html">Fosse pédologique</a></li>
-        <li><a href="analyses.html">Analyses du sol</a></li>
-        <li><a href="recommandation.html">Recommandation</a></li>
-        <li><a href="a-propos.html">À propos</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
+  <head>
+    <meta charset="UTF-8" >
+    <meta name="viewport" content="width=device-width, initial-scale=1" >
+    <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
+    <meta
+      name="description"
+      content="Cartographier une parcelle agricole avec un drone et un GPS : planification de la mission, collecte et traitement des données."
+    >
+    <title>Cartographie — CartoDrone</title>
+    <link rel="stylesheet" href="../css/style.css" >
+    <script src="../js/script.js" defer></script>
+  </head>
+  <body>
+    <!--en tete-->
+    <header class="entete">
+      <a class="logo" href="../index.html">
+        <img
+          src="../images/logo.png"
+          alt="CartoDrone, retour à l'accueil"
+          width="173"
+          height="180"
+        >
+      </a>
+      <button
+        class="bouton-menu"
+        type="button"
+        aria-expanded="false"
+        aria-controls="menu"
+      >
+        ☰ Menu
+      </button>
+      <nav class="menu-principal" id="menu"  aria-label="Menu principal">
+        <ul>
+          <li><a href="../index.html">Accueil</a></li>
+          <li>
+            <a href="cartographie.html" aria-current="page">Cartographie</a>
+          </li>
+          <li><a href="fosse.html">Fosse pédologique</a></li>
+          <li><a href="analyses.html">Analyses du sol</a></li>
+          <li><a href="recommandation.html">Recommandation</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
 
-  <main>
-    <h1>Cartographie de la parcelle par drone</h1>
+    <main>
 
-    <!-- TODO :
-      Expliquez comment la parcelle a été cartographiée avec un drone et un GPS :
-      planification de la mission, collecte, traitement, carte obtenue et surface.
-      Ajoutez votre capsule vidéo et au moins un lien vers une ressource web fiable.
-      Le détail complet va dans docs/rapport-cartographie.md.
-    -->
-  </main>
+      <div class="contenu">
+        <h1>Cartographier un terrain par drone</h1>
+        <p>
+          Survolez la parcelle et transformez des images aériennes en une carte
+          exploitable.
+        </p>
+        <img
+          class="photo"
+          src="../images/drone-tablette.webp"
+          alt="une personne pilote un drone"
 
-  <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
-  </footer>
-</body>
+        >
+
+        <h2>Les étapes clés</h2>
+        <div class="grille trois-colonnes">
+          <article class="carte">
+            <h3><span class="numero">01</span>Préparer la mission</h3>
+            <p>
+              Délimiter la parcelle, vérifier la météo et les règles de vol.
+            </p>
+          </article>
+          <article class="carte">
+            <h3><span class="numero">02</span>Acquérir les images</h3>
+            <p>
+              Programmer des lignes parallèles avec un recouvrement adapté à la
+              mission.
+            </p>
+          </article>
+          <article class="carte">
+            <h3><span class="numero">03</span>Lire la carte</h3>
+            <p>
+              Assembler les images en orthomosaïque et vérifier les anomalies
+              sur le terrain.
+            </p>
+          </article>
+        </div>
+        <a class="lien-fort" href="https://meilleur-drone.fr/articles/guide-drone-cartographie-photogrammetrie/"
+          >En savoir plus : Drone pour la Cartographie (Guide Complet 2026) ➜</a
+        >
+
+        <h2>Présentation de la cartographie du site de la fosse pédologie</h2>
+        <div class="grille deux-colonnes">
+          <figure>
+            <img
+              class="photo"
+              src="../images/carte.jpg"
+              alt="Illustration d'une carte du site de la fosse Pédologie"
+              
+            >
+            <figcaption class="note">Parcelle école (illustration)</figcaption>
+          </figure>
+          <figure>
+            <img
+              class="photo"
+              src="../images/droneImg1.jpeg"
+              alt="Petit drone en vol et téléphone affichant l'image de sa caméra"
+              
+            >
+            <figcaption>
+              <a class="lien-fort" href="reglementation.html"
+                >Consulter la réglementation ivoirienne sur les drones ➜</a
+              >
+            </figcaption>
+          </figure>
+        </div>
+
+        <h2>Notre capsule vidéo</h2>
+        
+      <video controls >
+        <source src="../videos/cartovideoproject.mp4" type="video/mp4">
+      </video>
+        <div class="zone-video">
+          Vidéo de la cartographie 
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <p>
+        CartoDrone · Brief 3 · Décembre 2026 ·KAMBOU Roméo Xavier
+      </p>
+    </footer>
+  </body>
 </html>
