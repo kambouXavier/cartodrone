@@ -19,20 +19,443 @@
 
 /* ===== VARIABLES : charte graphique ===== */
 
+:root {
+  --vert: #1f361a;
+  --fond: #e5ecdf;
+  --carte: #fffdf8;
+  --blanc: #ffffff;
+  --noir: #111111;
+  --gris: #d9d9d9;
+  --rayon: 16px;
+}
 
 /* ===== BASE ===== */
 
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: Inter, Arial, sans-serif;
+  line-height: 1.5;
+  color: var(--noir);
+  background: var(--fond);
+  overflow-wrap: break-word;
+}
+
+img,
+video {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+a {
+  color: var(--vert);
+}
+h1 {
+  font-size: 32px;
+  line-height: 1.15;
+}
+h2 {
+  font-size: 25.6px;
+  line-height: 1.2;
+}
+h3 {
+  font-size: 16.8px;
+}
+main {
+  padding: 24px 16px 40px;
+}
 
 /* ===== EN-TÊTE ET MENU ===== */
 
+.entete {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 16px;
+  background: var(--blanc);
+}
+
+.logo img {
+  width: 58px;
+}
+
+.bouton-menu {
+  display: none;
+  font: inherit;
+  font-weight: 700;
+  padding: 8px 14px;
+  border: 1px solid var(--vert);
+  border-radius: 10px;
+  background: var(--blanc);
+  color: var(--vert);
+  cursor: pointer;
+}
+.menu-principal {
+  width: 100%;
+}
+.menu-principal ul {
+  list-style: none;
+}
+.menu-principal a {
+  display: block;
+  padding: 10px 14px;
+  border-radius: 12px;
+  color: var(--noir);
+  font-weight: 600;
+  text-decoration: none;
+}
+.menu-principal a:hover,
+.menu-principal a[aria-current="page"] {
+  background: var(--fond);
+}
+
+/* La classe « js » est ajoutée par script.js : sans JavaScript,
+   le menu reste visible. */
+.js .bouton-menu { display: block; }
+.js .menu-principal { display: none; }
+.js .menu-principal.ouvert { display: block; }
+
+/* ===== COMPOSANT ===== */
+
+.bouton {
+  display: inline-block;
+  font: inherit;
+  font-weight: 700;
+  padding: 12px 22px;
+  border: 1px solid transparent;
+  border-radius: 12px;
+  color: var(--blanc);
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  background: var(--vert);
+  margin-top: 16px;
+}
+.bouton-clair {
+  background: var(--fond);
+  color: var(--noir);
+}
+.bouton-contour {
+  border-color: rgb(255 255 255 / 40%);
+  background: rgb(255 255 255 / 20%);
+}
+.lien-fort {
+  display: inline-block;
+  padding: 4px 0;
+  color: var(--noir);
+  font-weight: 700;
+}
+
+/* ===== 6. ACCUEIL ===== */
+.arriere {
+  background: #172a1c;
+  color: var(--blanc);
+}
+.arriere-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  object-position: 75% center;
+}
+.arriere-texte {
+  padding: 24px 16px 32px;
+}
+.arriere-texte {
+  margin-top: 16px;
+}
+.surtitre {
+  font-size: 12px;
+  font-weight: 700;
+}
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.chiffres {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  list-style: none;
+  font-weight: 700;
+}
+.chiffres strong {
+  display: block;
+  font-size: 32px;
+}
+.categorie {
+  margin-top: 40px;
+}
+
+.appel {
+  padding: 24px 20px;
+  background: var(--vert);
+  color: var(--blanc);
+  border-radius: var(--rayon);
+  margin-top: 16px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.photo {
+  width: 100%;
+  border-radius: var(--rayon);
+}
+main.accueil {
+  padding: 0 0 40px;
+}
+.categories {
+  padding: 32px 16px 0;
+}
 
 /* ===== CONTENU ===== */
+.contenu {
+  max-width: 900px;
+  margin: 0 auto;
+}
+.contenu {
+  margin-top: 20px;
+}
+.contenu h2 {
+  margin-top: 36px;
+}
+.carte {
+  padding: 20px;
+  border-radius: var(--rayon);
+  background: var(--carte);
+}
+.carte {
+  margin-top: 12px;
+}
+.grille {
+  display: grid;
+  gap: 16px;
+}
+.grille {
+  min-width: 0;
+}
+.zone-video {
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  border-radius: var(--rayon);
+  text-align: center;
+}
+video {
+  width: 100%;
+  border-radius: var(--rayon);
+  margin-top: 16px;
+  max-height: 445px;
+}
 
+/* Profil de la fosse */
+
+.profil {
+  list-style: none;
+  border-radius: 10px;
+}
+.profil li {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 12px;
+  color: var(--blanc);
+}
+.profil .lettre {
+  min-width: 34px;
+  padding: 4px;
+  border: 1px solid;
+  border-radius: 6px;
+  text-align: center;
+  font-weight: 700;
+}
+.profil .detail {
+  flex: 1;
+}
+.profil small {
+  display: block;
+}
+.horizon-o {
+  background: #4a433c;
+}
+.horizon-a {
+  background: #3b342e;
+}
+.horizon-b {
+  background: #9c7a54;
+}
+.profil .horizon-c {
+  background: #8f4726;
+  color: var(--noir);
+}
+
+/* Tableaux */
+
+.cadre-tableau {
+  overflow-x: auto;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+caption {
+  padding-bottom: 8px;
+  font-size: 16px;
+  text-align: left;
+}
+th,
+td {
+  padding: 10px 6px;
+  border-bottom: 1px solid var(--noir);
+  text-align: left;
+}
+
+/* Résultat de la recommandation */
+.verdict {
+  padding: 14px;
+  border-radius: 10px;
+  background: var(--fond);
+  font-weight: 600;
+}
+.verdict.echec {
+  background: #f7dddd;
+  color: var(--rouge);
+}
+.avertissement {
+  padding: 14px;
+  border: 1px solid var(--noir);
+  border-radius: 10px;
+}
+.cache {
+  display: none;
+}
+
+/* réglementation */
+.article {
+  max-width: 75ch;
+}
+.article h2 {
+  margin-top: 32px;
+  font-size: 1.3rem;
+}
+.article h3 {
+  margin-top: 20px;
+}
+.article ul {
+  padding-left: 22px;
+}
 
 /* ===== FORMULAIRES ===== */
 
+.champ label {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: 700;
+}
+input,
+select,
+textarea {
+  width: 100%;
+  font: inherit;
+  padding: 12px;
+  border: 1px solid var(--noir);
+  border-radius: 10px;
+  background: var(--carte);
+  color: var(--noir);
+}
 
 /* ===== PIED DE PAGE ===== */
-
+footer {
+  padding: 20px 16px;
+  border-top: 1px solid var(--noir);
+  text-align: center;
+}
 
 /* ===== RESPONSIVE ===== */
+
+/* ==== tablette (700 px et plus) ===== */
+@media (min-width: 700px) {
+  h1 {
+    font-size: 2.8rem;
+  }
+  h2 {
+    font-size: 2rem;
+  }
+  main {
+    padding: 40px 40px 56px;
+  }
+  .arriere-image {
+    height: 300px;
+  }
+  .arriere-texte {
+    padding: 32px 40px 40px;
+  }
+  .actions {
+    flex-direction: row;
+  }
+  .deux-colonnes {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+  .trois-colonnes {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .champs {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .champ-large {
+    grid-column: 1 / -1;
+  }
+}
+
+/* ===== 10. ORDINATEUR (1024 px et plus) ===== */
+@media (min-width: 1024px) {
+  h1 {
+    font-size: 3.4rem;
+  }
+
+  .entete {
+    padding: 8px 24px;
+    flex-wrap: nowrap;
+  }
+  .js .bouton-menu {
+    display: none;
+  }
+  .menu-principal,
+  .js .menu-principal {
+    display: block;
+    width: auto;
+  }
+  .menu-principal ul {
+    display: flex;
+    gap: 4px;
+  }
+
+  /* La photo passe derrière le texte, comme sur la maquette */
+  .arriere {
+    position: relative;
+  }
+  .arriere-image {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+    object-position: right center;
+  }
+  .arriere-texte {
+    position: relative;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 64px 40px 40px;
+  }
+
+  .trois-colonnes {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .champs {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
